@@ -1,0 +1,461 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Mulish", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+/* nav bar */
+section.sec-One {
+  height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("../img/1.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.logo img {
+  float: left;
+}
+
+.container {
+  width: 85%;
+  margin: 0 auto;
+  position: relative;
+}
+
+nav .container ul {
+  list-style: none;
+  float: right;
+}
+
+nav .container li {
+  padding: 20px;
+  float: left;
+}
+
+nav .container li a {
+  text-decoration: none;
+  color: white;
+}
+
+nav .container li a.first-a {
+  color: #e65f78;
+}
+
+.clr {
+  clear: both;
+}
+/* content section */
+.content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  width: 400px;
+}
+
+.content img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: solid 10px rgba(0, 0, 0, 0.2);
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: xx-large;
+  font-weight: bolder;
+  color: white;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+span {
+color: #e65f78 !important; 
+  text-transform: uppercase;
+}
+.text-content{
+  position: relative;
+  text-align: center;
+  text-transform: capitalize;
+  color: white;
+width: 100%;
+}
+.text-content::after{
+content: "";
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50% , -50%);
+animation:cont 5s alternate linear  infinite;
+}
+
+ @keyframes cont{
+  0%{
+ content: "I'm";
+  }
+    10%{
+ content: "I'm a";
+  }
+      15%{
+ content: "I'm a";
+  }
+        20%{
+ content: "I'm a W";
+  }
+          25%{
+ content: "I'm a Wep ";
+  }
+            30%{
+ content: "I'm a Wep  D ";
+  }
+              35%{
+ content: "I'm a Wep  De ";
+  }
+                40%{
+ content: "I'm a Wep  Dev ";
+  }
+                  45%{
+ content: "I'm a Wep  Devle ";
+  }
+                  50%{
+ content: "I'm a Wep  Devleop ";
+  }
+                  55%{
+ content: "I'm a Wep  Devleope ";
+  }
+                  60%{
+ content: "I'm a Wep  Devleoper";
+  }
+} 
+
+
+.content p {
+  color: white;
+}
+
+/* about section */
+section.about {
+  height: 100vh;
+}
+.about-wrapper {
+  padding-top: 200px;
+  height: 100vh;
+
+}
+.content-left {
+  height: 100%;
+  position: relative;
+}
+.bg-img{
+  border: 20px solid black;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+transform: translate(-50px, -50px);
+transition: transform 2s ease;
+
+}
+.about-wrapper:hover .bg-img {
+transform: translate(-70px, -70px);
+}
+.about-wrapper .content-left img {
+  height: 400px;
+  width: 100%;
+  border-radius: 20px;
+    height: 100%;
+transform: translate(-100px, -100px);
+transition: transform 2s ease;
+}
+
+.about-wrapper:hover .content-left img{
+transform: translate(50px, -70px);
+
+}
+section.about .container .title {
+  margin-top: 75px;
+}
+
+
+section.about .container h2,
+.content-right h3 {
+  font-size: 20px;
+  font-weight: 800;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+}
+
+.about-wrapper .content-left {
+  float: left;
+  width: 50%;
+}
+
+.about-wrapper .content-right {
+  float: right;
+  width: 50%;
+  padding-left: 60px;
+}
+
+.title-right {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.content-right ul {
+  list-style: none;
+}
+
+.content-right ul.left {
+  float: left;
+  width: 50%;
+}
+
+.content-right ul.right {
+  float: right;
+  width: 50%;
+}
+
+
+button.cv {
+  margin-top: 20px;
+  color: white;
+  padding: 20px 50px;
+  background-color: #e65f78;
+  border: none;
+  font-size: 15px;
+}
+/* Services */
+.title-services{
+  padding-top: 20px;
+  margin-top: 100px;
+}
+section.Services{
+background-color: #eee;
+height: 800px;
+}
+.items-serv{
+  margin-top: 100px;
+  background-color: #eee;
+
+}
+.item{
+  position: relative;
+  float: left;
+width: calc(100% / 3 - 50px);
+  background-color:white;
+  height: 150px;
+padding: 0 20px;
+margin: 20px ;
+box-shadow: 0px 0px 20px rgba(0, 0, 0, .09);;
+}
+.items-serv a,p.interested {
+color: black;
+text-transform: capitalize;
+font-size: 20px;
+font-weight: bold;
+margin-top: 50px;
+}
+
+section.Services .items-serv .item .title{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50% , -50%);
+}
+
+/* protfolio */
+section.Portfolio {
+  height: 100vh;
+}
+.title-portfolio{
+  padding-top: 150px;
+}
+section.Portfolio .container .works ul{
+list-style: none;
+  padding-top: 50px;
+
+}
+section.Portfolio .container .works ul li{
+  float: left;
+
+}
+section.Portfolio .container .works ul li a{
+  text-decoration: none;
+  padding: 20px;
+  color: black;
+      padding-top: 50px;
+
+}
+.first-a{
+  padding: 0 !important;
+}
+
+ section.Portfolio .container .item-portfolio .test{
+  float: left;
+  width: calc(100% / 3 ) ;
+  display: block;
+  padding: 10px 20px 10px 0;
+}
+ section.Portfolio .container .item-portfolio  .test .items{
+  overflow: hidden;
+    width: 100%;
+      display: block;
+      height: 400px;
+ }
+
+section.Portfolio .container .item-portfolio .items img{
+  width: 100%;
+  height: 100%;
+  transition: all 3s ease; 
+}
+
+section.Portfolio .container .item-portfolio .items:hover  img{
+transform: scale(1.2) ;
+}
+/* number */
+
+section.number{
+  margin-top: 200px;
+  width: 100%;
+  height: 30vh;
+    background: linear-gradient( rgba(0, 0, 0, 0.8)),
+    url("../img/ravenna.png");
+}
+
+section.number , span{
+color: white;
+text-align: center;
+
+}
+section.nunber{
+    margin: auto;
+}
+section.number ul {
+list-style: none;
+
+}
+section.number ul li {
+float: left;
+width: 25%;
+position: relative;
+margin: 100px 0px 40px 0px;
+padding-left: 40px;
+}
+/* news */
+
+
+.items-n h3{
+  margin-top: 10px;
+}
+section.news{
+height: 100vh;
+padding: 20px;
+background-color: #eee;
+}
+.title-news{
+  margin-bottom: 150px;
+}
+.news-card{
+  float: left;
+  width: calc(100% / 3 ) ;
+    display: block;
+  padding: 20px;
+}
+.news-image{
+  overflow: hidden;
+    width: 100%;
+      display: block;
+      height: 250px;
+}
+  section.news .items-news .news-card .news-image img{
+  width: 100%;
+  transition: all 0.3s ease;
+height: auto;
+  }
+
+  section.news .items-news .news-card:hover img{
+  transform: scale(1.1) rotate(3deg)  ;
+  }
+  /* Contact */
+  section.Contact{
+    height: 100vh;
+    padding: 20px 20px 20px 0;
+    position: relative;
+    display: block;
+  }
+  .title-services , .title-services h3{
+    margin-bottom: 10px;
+  }
+
+
+    section.Contact .about-image input{
+display: block;
+width: 100%;
+padding: 20px;
+margin: 0px 20px 20px 0;
+    }
+        section.Contact .about-image input[type="button"]{
+          color: white;
+          background-color: #e65f78;
+          border: none;
+          text-transform: capitalize;
+          width: 50%;
+          margin: 20px 20px 20px 0;
+        }
+  section.Contact .about-image textarea{
+    width: 100%;
+    height: 120px;
+    padding: 20px;
+}
+ section.Contact .container .title-services{
+margin-top: -20px; 
+ width: 50%;
+}
+  .about-image{
+    width: calc(50% , -50px);
+    float: left;
+padding-right: 50px;
+
+  }
+/* contact right */ 
+.content-right{
+  float: right;
+width: 50%;
+position: relative;
+height: 60vh;
+}
+section.Contact .container .content-right, form{
+  position: absolute;
+top: 136%;
+}
+form{
+  left: 0;
+  width: 50%;
+  padding-right: 20px;
+}
+section.Contact .container .content-right{
+left:50%;
+}
+
+/* footer */
+footer{
+
+  height: 30vh;
+  text-align: center;
+  background-color: black;
+  color: white;
+  position: relative;
+
+}
+
+h5{
+position: absolute;
+top: 15vh;
+}
+
